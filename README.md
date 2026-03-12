@@ -29,12 +29,11 @@ It requires root privileges to install system packages, create the virtual envir
 Usage
 
 Run the following command as root on a fresh Debian 12 or 13 container:
-    Bash
+Bash
 
-    bash install_goip.sh
+    bash goip-sms-server.sh
 
 The script will automatically clean up any previous installations in /opt/goip-server and build the new environment from scratch.
-Default Access
 
 Once the script finishes, the services will start automatically.
 
